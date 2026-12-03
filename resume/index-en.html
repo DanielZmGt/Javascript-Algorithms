@@ -467,6 +467,13 @@
         padding: 30px 20px;
       }
     }
+  
+    /* Print: screenshots stay on the web version only, to keep the PDF at two pages */
+    @media print {
+      .project-gallery {
+        display: none;
+      }
+    }
   </style>
 </head>
 
@@ -729,6 +736,7 @@
       <!-- Featured Projects -->
       <section>
         <h2 class="section-title">Featured Projects</h2>
+        <p class="project-note">&#128274; Nexus and 3ZG code is private; source access can be granted to recruiters on request.</p>
 
         <!-- Nexus POS -->
         <div class="project">
@@ -781,7 +789,7 @@
               <img src="img/nexus-inventory.jpg" alt="Nexus POS &mdash; physical inventory module" loading="lazy" />
             </a>
           </div>
-          <p class="project-note">&#128274; Private project &mdash; source&#8209;code access can be granted to recruiters for inspection on request.</p>
+          
         </div>
 
         <!-- Nexus Cloud & Licensing Infrastructure -->
@@ -812,7 +820,7 @@
             <li><strong>450 test cases</strong> over a dependency&#8209;injected route layer that runs with no network
               and no database.</li>
           </ul>
-          <p class="project-note">&#128274; Private project &mdash; source&#8209;code access can be granted to recruiters for inspection on request.</p>
+          
         </div>
 
         <!-- 3ZG Tool Nest -->
@@ -848,7 +856,7 @@
               <img src="img/tool-nest-bank-tagger.jpg" alt="3ZG Tool Nest &mdash; Bank Statement Tagger" loading="lazy" />
             </a>
           </div>
-          <p class="project-note">&#128274; Private project &mdash; source&#8209;code access can be granted to recruiters for inspection on request.</p>
+          
         </div>
 
         <!-- Galería y Enmarcados del Bajío -->
@@ -894,19 +902,6 @@
         </div>
       </section>
 
-      <!-- Workflow Optimization Tools -->
-      <section class="workflow">
-        <h2 class="section-title">Workflow Optimization</h2>
-        <p>
-          Consistent use of automation and AI&#8209;assisted tools to accelerate development: <strong>Claude
-            Code</strong>
-          as a terminal&#8209;based coding assistant, <strong>GitHub Actions</strong> for CI/CD pipelines,
-          <strong>Docker&nbsp;/&nbsp;Docker Compose</strong> for reproducible environments, and
-          <strong>Vercel&nbsp;/&nbsp;Railway</strong> for zero&#8209;downtime continuous deployments. On Nexus this
-          extends to a fully scripted <strong>release pipeline</strong> whose verification gates abort the release
-          rather than ship a broken delivery channel.
-        </p>
-      </section>
 
     </main>
   </div>

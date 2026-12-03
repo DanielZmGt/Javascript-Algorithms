@@ -466,6 +466,13 @@
         padding: 30px 20px;
       }
     }
+  
+    /* Impresión: las capturas quedan solo en la versión web para que el PDF quepa en dos páginas */
+    @media print {
+      .project-gallery {
+        display: none;
+      }
+    }
   </style>
 </head>
 
@@ -729,6 +736,7 @@
       <!-- Proyectos Destacados -->
       <section>
         <h2 class="section-title">Proyectos destacados</h2>
+        <p class="project-note">&#128274; El código de Nexus y 3ZG es privado; puedo compartir acceso con reclutadores que lo soliciten.</p>
 
         <!-- Nexus POS -->
         <div class="project">
@@ -780,8 +788,7 @@
               <img src="img/nexus-inventory.jpg" alt="Nexus POS — módulo de inventario físico" loading="lazy" />
             </a>
           </div>
-          <p class="project-note">&#128274; Código privado — puedo dar acceso a reclutadores para revisión, a solicitud.
-          </p>
+          
         </div>
 
         <!-- Infraestructura de Nube y Licenciamiento -->
@@ -812,8 +819,7 @@
             <li><strong>450 casos de prueba</strong> sobre una capa de rutas con inyección de dependencias que corre
               sin red y sin base de datos.</li>
           </ul>
-          <p class="project-note">&#128274; Código privado — puedo dar acceso a reclutadores para revisión, a solicitud.
-          </p>
+          
         </div>
 
         <!-- 3ZG Tool Nest -->
@@ -846,8 +852,7 @@
               <img src="img/tool-nest-bank-tagger.jpg" alt="3ZG Tool Nest — clasificador de estados de cuenta" loading="lazy" />
             </a>
           </div>
-          <p class="project-note">&#128274; Código privado — puedo dar acceso a reclutadores para revisión, a solicitud.
-          </p>
+          
         </div>
 
         <!-- Galería y Enmarcados del Bajío -->
@@ -894,19 +899,6 @@
         </div>
       </section>
 
-      <!-- Herramientas de Optimización de Flujo de Trabajo -->
-      <section class="workflow">
-        <h2 class="section-title">Optimización del flujo de trabajo</h2>
-        <p>
-          Uso habitual de herramientas de automatización e IA para acelerar el desarrollo: <strong>Claude Code</strong>
-          como asistente de codificación por terminal, <strong>GitHub Actions</strong> para pipelines de CI/CD,
-          <strong>Docker&nbsp;/ Docker Compose</strong> para entornos reproducibles, y <strong>Vercel&nbsp;/
-            Railway</strong>
-          para despliegues continuos con zero-downtime. En Nexus esto se extiende a un <strong>pipeline de release
-            completamente automatizado</strong> cuyas compuertas de verificación abortan el release antes que entregar
-          un canal roto.
-        </p>
-      </section>
 
     </main>
   </div>
