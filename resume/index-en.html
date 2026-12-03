@@ -650,13 +650,11 @@
       <section class="profile">
         <h2 class="section-title">Professional Profile</h2>
         <p>
-          Full&#8209;Stack Developer who ships production software end to end &mdash; Windows desktop, cloud services,
-          and the web. Founder and lead engineer of <strong>Nexus POS</strong>, a commercial point&#8209;of&#8209;sale
-          platform in live production use, where I own every layer: an embedded PHP application server inside a
-          .NET&nbsp;8 WPF launcher, a dual&#8209;engine SQLite/MariaDB data layer, LAN multi&#8209;terminal operation
-          with offline degradation, and a TypeScript licensing, payments and AI backend on Vercel, Railway and Supabase.
-          Equally fluent in the modern web stack &mdash; Next.js, React, Astro, Python/FastAPI &mdash; with a strong
-          bias toward tested, secure systems and automated release pipelines.
+          Bilingual (English/Spanish) full&#8209;stack developer who ships production software end to end. Founder and
+          lead engineer of <strong>Nexus POS</strong>, a commercial point&#8209;of&#8209;sale platform in use at retail
+          stores in central Mexico: Windows desktop app (PHP&nbsp;8.2, .NET&nbsp;8), cloud licensing and payments
+          backend (TypeScript, Supabase, Stripe) and marketing site (Astro, React). Focused on automated testing, CI/CD
+          and Mexican e&#8209;invoicing (CFDI&nbsp;4.0). Available for remote work overlapping US business hours.
         </p>
       </section>
 
@@ -671,11 +669,10 @@
           </div>
           <p class="job-org">Multi&#8209;vertical retail point&#8209;of&#8209;sale platform</p>
           <ul>
-            <li>Sole architect and principal engineer of a commercial POS running in <strong>live production
+            <li>Lead architect and principal engineer of a commercial POS running in <strong>live production
                 installs</strong>, configurable across <strong>14 retail verticals</strong> &mdash; desktop
               application, cloud licensing service, installer, and marketing site.</li>
-            <li>Own the full release pipeline: automated version bump, build, integrity sealing, installer
-              compilation, cloud publish and delivery&#8209;channel verification &mdash; <strong>108 tracked
+            <li>Own the full release pipeline: automated version bump, build, installer compilation, cloud publish and delivery&#8209;channel verification &mdash; <strong>108 tracked
                 releases</strong> shipped.</li>
             <li>Built the engineering discipline around it: <strong>383 test files</strong> across five runners
               (pytest, xUnit, node:test, bash, PHP) and <strong>5 CI workflows</strong>, including a nightly
@@ -764,9 +761,8 @@
               trigger. Routing, body parsing, size limits, CORS and rate limiting are hand&#8209;written, with no HTTP
               framework.</li>
             <li>Per&#8209;machine licensing and entitlement service: three sales tiers over a 12&#8209;module catalog
-              plus add&#8209;ons sold &agrave; la carte, with the effective module set always derived from a signed
-              artifact rather than client&#8209;writable state.</li>
-            <li>Signed auto&#8209;update channel with a release gate that distinguishes &ldquo;already up to
+              plus add&#8209;ons sold &agrave; la carte.</li>
+            <li>Auto&#8209;update channel with a release gate that distinguishes &ldquo;already up to
               date&rdquo; from &ldquo;the channel is dead&rdquo; &mdash; two conditions that otherwise return an
               identical HTTP 204 and once stalled an entire release silently.</li>
             <li>Payments through Stripe (Checkout plus signature&#8209;verified webhooks) and Conekta, covering both
