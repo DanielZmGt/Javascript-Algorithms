@@ -329,6 +329,17 @@
       box-shadow: 0 4px 14px rgba(0, 0, 0, .16);
     }
 
+    .project-code {
+      margin-top: 6px;
+      font-size: .8rem;
+      color: #555;
+    }
+
+    .project-code a {
+      color: #1c2b3a;
+      font-weight: 600;
+    }
+
     .project-note {
       margin-top: 10px;
       font-size: .8rem;
@@ -466,6 +477,13 @@
         padding: 30px 20px;
       }
     }
+  
+    /* Impresión: las capturas quedan solo en la versión web para que el PDF quepa en dos páginas */
+    @media print {
+      .project-gallery {
+        display: none;
+      }
+    }
   </style>
 </head>
 
@@ -479,7 +497,7 @@
         <!-- Reemplaza photo.jpg con tu imagen en la misma carpeta -->
         <img src="photo.jpg" alt="Daniel Zamudio" />
         <h1>Daniel Sebastian<br>Zamudio Gutiérrez</h1>
-        <p class="title">Desarrollador Full‑Stack</p>
+        <p class="title">Desarrollador Full‑Stack<br>Bilingüe español / inglés</p>
       </div>
 
       <!-- Contacto -->
@@ -498,14 +516,14 @@
               <path
                 d="M22 16.92v3a2 2 0 01-2.18 2A19.72 19.72 0 013.09 4.18 2 2 0 015.08 2h3a2 2 0 012 1.72c.127.96.36 1.903.7 2.81a2 2 0 01-.45 2.11L9.09 9.91a16 16 0 006.99 7l1.27-1.27a2 2 0 012.11-.45c.907.34 1.85.573 2.81.7A2 2 0 0122 17.92z" />
             </svg>
-            541‑916‑6276
+            +52&nbsp;462&nbsp;220&nbsp;2004
           </li>
           <li>
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z" />
               <circle cx="12" cy="10" r="3" />
             </svg>
-            Selma, Oregon 97538
+            Paseo de los Pinos 1103, Irapuato, Guanajuato
           </li>
           <li>
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -527,10 +545,10 @@
 
       <!-- Habilidades técnicas -->
       <div class="sidebar-section">
-        <h2>Habilidades Técnicas</h2>
+        <h2>Habilidades técnicas</h2>
         <ul class="skills-list">
           <li class="skill-item">
-            <span class="label">PHP / Apps Server‑Rendered</span>
+            <span class="label">PHP / Aplicaciones renderizadas en servidor</span>
             <div class="skill-bar">
               <div class="skill-bar-fill" style="width:94%"></div>
             </div>
@@ -560,7 +578,7 @@
             </div>
           </li>
           <li class="skill-item">
-            <span class="label">C# / .NET y Escritorio WPF</span>
+            <span class="label">C# / .NET y escritorio WPF</span>
             <div class="skill-bar">
               <div class="skill-bar-fill" style="width:80%"></div>
             </div>
@@ -572,7 +590,7 @@
             </div>
           </li>
           <li class="skill-item">
-            <span class="label">Docker / CI&nbsp;y&nbsp;CD</span>
+            <span class="label">Docker / CI/CD</span>
             <div class="skill-bar">
               <div class="skill-bar-fill" style="width:82%"></div>
             </div>
@@ -582,7 +600,7 @@
 
       <!-- Stack / Herramientas -->
       <div class="sidebar-section">
-        <h2>Stack &amp; Herramientas</h2>
+        <h2>Tecnologías y herramientas</h2>
         <div class="tag-list">
           <span class="tag">PHP 8.2</span>
           <span class="tag">C# / .NET 8</span>
@@ -613,6 +631,12 @@
           <span class="tag">vitest / pytest / xUnit</span>
           <span class="tag">JWT / Auth</span>
           <span class="tag">OCR / pandas</span>
+          <span class="tag">APIs REST</span>
+          <span class="tag">Prisma</span>
+          <span class="tag">CFDI 4.0 / SAT</span>
+          <span class="tag">Bootstrap</span>
+          <span class="tag">cloudflared</span>
+          <span class="tag">Claude Code</span>
         </div>
       </div>
 
@@ -620,7 +644,7 @@
       <div class="sidebar-section">
         <h2>Idiomas</h2>
         <ul class="lang-list">
-          <li><span>Español</span><span class="lang-level">Nativo</span></li>
+          <li><span>Español</span><span class="lang-level">Lengua materna</span></li>
           <li><span>Inglés</span><span class="lang-level">Avanzado (IELTS C1)</span></li>
         </ul>
       </div>
@@ -629,9 +653,9 @@
       <div class="sidebar-section">
         <h2>Certificaciones</h2>
         <ul style="list-style: none; font-size: 0.85rem; color: inherit; display: flex; flex-direction: column; gap: 8px;">
-          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/javascript-v9" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">JavaScript (V9)</a></li>
-          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/responsive-web-design" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Responsive Web Design</a></li>
-          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/javascript-algorithms-and-data-structures-v8" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">JavaScript Algorithms &amp; Data Structures</a></li>
+          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/javascript-v9" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">freeCodeCamp — JavaScript (v9)</a></li>
+          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/responsive-web-design" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">freeCodeCamp — Responsive Web Design</a></li>
+          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/javascript-algorithms-and-data-structures-v8" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">freeCodeCamp — JavaScript Algorithms &amp; Data Structures</a></li>
         </ul>
       </div>
 
@@ -642,22 +666,21 @@
 
       <!-- Perfil Profesional -->
       <section class="profile">
-        <h2 class="section-title">Perfil Profesional</h2>
+        <h2 class="section-title">Perfil profesional</h2>
         <p>
-          Desarrollador Full‑Stack que entrega software de producción de extremo a extremo: escritorio en Windows,
-          servicios en la nube y web. Fundador e ingeniero principal de <strong>Nexus POS</strong>, una plataforma
-          comercial de punto de venta en uso productivo real, donde soy responsable de todas las capas: un servidor de
-          aplicación PHP embebido dentro de un lanzador WPF en .NET&nbsp;8, una capa de datos de doble motor
-          SQLite/MariaDB, operación multi‑caja en LAN con degradación sin conexión, y un backend de licenciamiento,
-          pagos e IA en TypeScript sobre Vercel, Railway y Supabase. Con el mismo dominio del stack web moderno
-          —Next.js, React, Astro, Python/FastAPI— y una fuerte inclinación por sistemas probados, seguros y con
-          pipelines de release automatizados.
+          Desarrollador full‑stack bilingüe (español/inglés) que diseña y entrega software en producción de principio a
+          fin. Autodidacta: programo con HTML, JavaScript y la línea de comandos de Windows (CMD, PowerShell) desde
+          2016. Fundador e ingeniero principal de <strong>Nexus POS</strong>, plataforma comercial de punto de venta en
+          uso en comercios del centro de México: aplicación de escritorio para Windows (PHP&nbsp;8.2, .NET&nbsp;8),
+          backend de licenciamiento y pagos en la nube (TypeScript, Supabase, Stripe) y sitio web (Astro, React).
+          Enfoque en pruebas automatizadas, CI/CD y facturación electrónica (CFDI&nbsp;4.0). Disponible para trabajo
+          remoto en horario de oficina de EE.&nbsp;UU.
         </p>
       </section>
 
       <!-- Experiencia Profesional -->
       <section>
-        <h2 class="section-title">Experiencia Profesional</h2>
+        <h2 class="section-title">Experiencia profesional</h2>
 
         <div class="job">
           <div class="job-header">
@@ -666,34 +689,60 @@
           </div>
           <p class="job-org">Plataforma multi‑vertical de punto de venta para comercio minorista</p>
           <ul>
-            <li>Arquitecto único e ingeniero principal de un POS comercial en <strong>instalaciones productivas
+            <li>Arquitecto e ingeniero principal de un POS comercial en <strong>instalaciones productivas
                 reales</strong>, configurable para <strong>14 giros de negocio</strong>: aplicación de escritorio,
               servicio de licenciamiento en la nube, instalador y sitio de marketing.</li>
-            <li>Responsable del pipeline de release completo y automatizado: incremento de versión, compilación,
-              sellado de integridad, generación del instalador, publicación en la nube y verificación del canal de
+            <li>Responsable del pipeline de release completo y automatizado: incremento de versión, compilación, generación del instalador, publicación en la nube y verificación del canal de
               entrega — <strong>108 versiones liberadas</strong>.</li>
-            <li>Construí la disciplina de ingeniería del producto: <strong>383 archivos de pruebas</strong> en cinco
+            <li>Establecí las prácticas de calidad del producto: <strong>383 archivos de pruebas</strong> en cinco
               ejecutores (pytest, xUnit, node:test, bash y PHP) y <strong>5 flujos de CI</strong>, con un simulacro
               nocturno de falla en LAN y una sonda diaria que detecta un canal de actualización caído antes que el
               cliente.</li>
             <li>También desarrollé dos productos complementarios sobre el mismo núcleo: un vertical para restaurantes
-              (servicio a mesa y pantalla de cocina) y un complemento de contabilidad de partida doble con cuadre
-              forzado en escritura.</li>
+              (servicio a mesa y pantalla de cocina) y un complemento de contabilidad de partida doble que valida el cuadre de cada póliza al registrarla.</li>
             <li>Entrega directa a clientes: levantamiento de requerimientos, migración de datos desde sistemas
               heredados, despliegue en sitio y soporte continuo.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <span class="job-role">Desarrollador Full‑Stack Freelance</span>
+            <span class="job-dates">2024 – Actualidad</span>
+          </div>
+          <p class="job-org">Proyectos para pequeñas empresas</p>
+          <ul>
+            <li><strong>3ZG Tool Nest:</strong> plataforma web interna que reemplazó scripts de escritorio dispersos
+              con herramientas por rol para estados de cuenta y archivos fiscales del SAT (detalle abajo).</li>
+            <li><strong>Punto de venta para carnicería</strong> (PHP/MySQL) para Carnicería Antonio: despliegue en
+              red local con varias PC, reforzamiento de seguridad y soporte remoto.</li>
+            <li>Migración de datos de sistemas de punto de venta heredados (Access .mdb → Nexus POS) para seis
+              comercios, cuadrada al centavo.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <span class="job-role">Carpintero líder — All Construction Elements</span>
+          </div>
+          <p class="job-org">Grants Pass, Oregón, EE. UU.</p>
+          <ul>
+            <li>Dirigí cuadrillas de carpintería en proyectos de construcción: presupuestos, programación de obra y
+              trato con clientes.</li>
           </ul>
         </div>
       </section>
 
       <!-- Proyectos Destacados -->
       <section>
-        <h2 class="section-title">Proyectos Destacados</h2>
+        <h2 class="section-title">Proyectos destacados</h2>
+        <p class="project-note">&#128274; Nexus y 3ZG son productos privados. Hay extractos del código publicados en GitHub, enlazados en cada proyecto; puedo dar acceso al código completo a reclutadores que lo soliciten.</p>
 
         <!-- Nexus POS -->
         <div class="project">
           <div class="project-header">
             <span class="project-name"><a href="https://www.nexuspos.com.mx" target="_blank"
-                rel="noopener noreferrer">Nexus POS — Plataforma de Escritorio</a></span>
+                rel="noopener noreferrer">Nexus POS — Plataforma de escritorio</a></span>
             <span class="project-stack">PHP 8.2 · C#/.NET 8 · WPF + WebView2 · SQLite / MariaDB · Inno Setup ·
               Astro 6</span>
           </div>
@@ -720,8 +769,9 @@
             </li>
             <li>Sitio de marketing en nexuspos.com.mx — Astro&nbsp;6 con islas de React&nbsp;19 y Tailwind&nbsp;v4, con
               alta de prueba autoservicio, checkout de Stripe, descargas restringidas, analítica propia sin cookies y
-              un asistente de IA en streaming endurecido contra inyección de prompts.</li>
+              un asistente de IA en streaming protegido contra inyección de prompts.</li>
           </ul>
+          <p class="project-code">Extractos del código: <a href="https://github.com/DanielZmGt/nexus-pos-showcase" target="_blank" rel="noopener noreferrer">núcleo del POS</a> &middot; <a href="https://github.com/DanielZmGt/nexuspos-landing-showcase" target="_blank" rel="noopener noreferrer">sitio de ventas</a></p>
           <div class="project-gallery">
             <a href="img/nexus-login.jpg" target="_blank" rel="noopener noreferrer">
               <img src="img/nexus-login.jpg" alt="Nexus POS — pantalla de acceso" loading="lazy" />
@@ -739,14 +789,13 @@
               <img src="img/nexus-inventory.jpg" alt="Nexus POS — módulo de inventario físico" loading="lazy" />
             </a>
           </div>
-          <p class="project-note">&#128274; Código privado — puedo dar acceso a reclutadores para revisión, a solicitud.
-          </p>
+          
         </div>
 
         <!-- Infraestructura de Nube y Licenciamiento -->
         <div class="project">
           <div class="project-header">
-            <span class="project-name">Infraestructura de Nube y Licenciamiento de Nexus</span>
+            <span class="project-name">Infraestructura de nube y licenciamiento de Nexus</span>
             <span class="project-stack">TypeScript 5.8 · Node 20 · Vercel · Railway · Supabase · Stripe ·
               Anthropic / NVIDIA NIM</span>
           </div>
@@ -759,9 +808,8 @@
               trabajos asíncronos. El ruteo, el parseo de cuerpo, los topes de tamaño, CORS y el limitador de tasa
               están escritos a mano, sin framework HTTP.</li>
             <li>Servicio de licenciamiento y habilitación por equipo: tres niveles de venta sobre un catálogo de 12
-              módulos más complementos a la carta, donde el conjunto vigente siempre se deriva de un artefacto firmado,
-              nunca de datos que el cliente pueda escribir.</li>
-            <li>Canal de actualización firmado con una compuerta de release que distingue «ya estás al día» de «el
+              módulos más complementos a la carta.</li>
+            <li>Canal de actualización automática con una compuerta de release que distingue «ya estás al día» de «el
               canal está muerto», dos condiciones que de otro modo devuelven el mismo HTTP 204 y que una vez detuvieron
               un release completo en silencio.</li>
             <li>Pagos con Stripe (Checkout y webhooks con verificación de firma) y Conekta, cubriendo compras únicas y
@@ -772,8 +820,8 @@
             <li><strong>450 casos de prueba</strong> sobre una capa de rutas con inyección de dependencias que corre
               sin red y sin base de datos.</li>
           </ul>
-          <p class="project-note">&#128274; Código privado — puedo dar acceso a reclutadores para revisión, a solicitud.
-          </p>
+          <p class="project-code">Extractos del código: <a href="https://github.com/DanielZmGt/nexus-cloud-showcase" target="_blank" rel="noopener noreferrer">backend en la nube</a> &middot; <a href="https://github.com/DanielZmGt/nexus-relevo-showcase" target="_blank" rel="noopener noreferrer">relevo de sincronización entre sucursales</a></p>
+          
         </div>
 
         <!-- 3ZG Tool Nest -->
@@ -788,8 +836,8 @@
             entorno de trabajo unificado y accesible desde el navegador.
           </p>
           <ul>
-            <li>Tagger de estados de cuenta de múltiples bancos mexicanos con soporte OCR; salida en Excel estructurado.
-            </li>
+            <li>Clasificador de estados de cuenta de varios bancos mexicanos (BBVA, Banamex, HSBC, Monex, Santander) con
+              soporte OCR; genera reportes estructurados en Excel.</li>
             <li>Consolidador de Excel y PDFs, Generador de importación IVA (archivos ASC → SAT), y extractor de UUIDs.
             </li>
             <li>Panel de administración con gestión granular de usuarios, herramientas y un agente de IA (Gemini).</li>
@@ -798,16 +846,28 @@
             <li>CI/CD con GitHub Actions: linting, pruebas, pip-audit, npm audit y generación de SBOM (CycloneDX).</li>
             <li>Internacionalización completa (inglés/español) y seguridad con RLS en todas las tablas de Supabase.</li>
           </ul>
+          <p class="project-code">Extractos del código: <a href="https://github.com/DanielZmGt/tool-nest-showcase" target="_blank" rel="noopener noreferrer">Tool Nest</a></p>
           <div class="project-gallery">
             <a href="img/tool-nest-dashboard.png" target="_blank" rel="noopener noreferrer">
               <img src="img/tool-nest-dashboard.png" alt="3ZG Tool Nest — panel de herramientas" loading="lazy" />
             </a>
             <a href="img/tool-nest-bank-tagger.jpg" target="_blank" rel="noopener noreferrer">
-              <img src="img/tool-nest-bank-tagger.jpg" alt="3ZG Tool Nest — tagger de estados de cuenta" loading="lazy" />
+              <img src="img/tool-nest-bank-tagger.jpg" alt="3ZG Tool Nest — clasificador de estados de cuenta" loading="lazy" />
             </a>
           </div>
-          <p class="project-note">&#128274; Código privado — puedo dar acceso a reclutadores para revisión, a solicitud.
-          </p>
+          
+        </div>
+
+        <!-- Code samples -->
+        <div class="project">
+          <div class="project-header">
+            <span class="project-name">Más muestras de código</span>
+            <span class="project-stack">Extractos públicos de proyectos privados en GitHub</span>
+          </div>
+          <ul>
+            <li><strong><a href="https://github.com/DanielZmGt/descarga-masiva-sat-showcase" target="_blank" rel="noopener noreferrer">Descarga masiva de CFDI del SAT</a></strong> &mdash; aplicación de escritorio en Python que descarga CFDI en lote desde el servicio web del SAT con e.firma.</li>
+            <li><strong><a href="https://github.com/DanielZmGt/sketchup-studio-showcase" target="_blank" rel="noopener noreferrer">SketchUp Studio</a></strong> &mdash; flujo de agentes que planea, construye, revisa y renderiza modelos de casas en SketchUp mediante MCP (Ruby).</li>
+          </ul>
         </div>
 
         <!-- Galería y Enmarcados del Bajío -->
@@ -819,10 +879,8 @@
           <p>
             Plataforma de e‑commerce y galería de arte con una herramienta de enmarcado virtual interactiva. Los
             usuarios
-            pueden previsualizar en tiempo real distintas molduras, matboards y fondos sobre sus obras antes de hacer un
-            pedido personalizado. Integra gestión de carrito, secciones de galería y tienda, y se despliega con CI
-            continuo
-            en Vercel.
+            pueden previsualizar en tiempo real distintas molduras, paspartús y fondos sobre sus obras antes de hacer un
+            pedido personalizado. Integra gestión de carrito, secciones de galería y tienda, y despliegue continuo en Vercel.
           </p>
         </div>
 
@@ -856,19 +914,6 @@
         </div>
       </section>
 
-      <!-- Herramientas de Optimización de Flujo de Trabajo -->
-      <section class="workflow">
-        <h2 class="section-title">Optimización de Flujo de Trabajo</h2>
-        <p>
-          Uso habitual de herramientas de automatización e IA para acelerar el desarrollo: <strong>Claude Code</strong>
-          como asistente de codificación por terminal, <strong>GitHub Actions</strong> para pipelines de CI/CD,
-          <strong>Docker&nbsp;/ Docker Compose</strong> para entornos reproducibles, y <strong>Vercel&nbsp;/
-            Railway</strong>
-          para despliegues continuos con zero-downtime. En Nexus esto se extiende a un <strong>pipeline de release
-            completamente automatizado</strong> cuyas compuertas de verificación abortan el release antes que entregar
-          un canal roto.
-        </p>
-      </section>
 
     </main>
   </div>

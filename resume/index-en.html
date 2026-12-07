@@ -325,6 +325,17 @@
       box-shadow: 0 4px 14px rgba(0, 0, 0, .16);
     }
 
+    .project-code {
+      margin-top: 6px;
+      font-size: .8rem;
+      color: #555;
+    }
+
+    .project-code a {
+      color: #1c2b3a;
+      font-weight: 600;
+    }
+
     .project-note {
       margin-top: 10px;
       font-size: .8rem;
@@ -467,6 +478,13 @@
         padding: 30px 20px;
       }
     }
+  
+    /* Print: screenshots stay on the web version only, to keep the PDF at two pages */
+    @media print {
+      .project-gallery {
+        display: none;
+      }
+    }
   </style>
 </head>
 
@@ -480,7 +498,7 @@
         <!-- Place your photo as photo.jpg in the same folder -->
         <img src="photo.jpg" alt="Daniel Zamudio" />
         <h1>Daniel Sebastian<br>Zamudio Guti&eacute;rrez</h1>
-        <p class="title">Full&#8209;Stack Developer</p>
+        <p class="title">Full&#8209;Stack Developer<br>Bilingual English / Spanish</p>
       </div>
 
       <!-- Contact -->
@@ -499,14 +517,14 @@
               <path
                 d="M22 16.92v3a2 2 0 01-2.18 2A19.72 19.72 0 013.09 4.18 2 2 0 015.08 2h3a2 2 0 012 1.72c.127.96.36 1.903.7 2.81a2 2 0 01-.45 2.11L9.09 9.91a16 16 0 006.99 7l1.27-1.27a2 2 0 012.11-.45c.907.34 1.85.573 2.81.7A2 2 0 0122 17.92z" />
             </svg>
-            541&#8209;916&#8209;6276
+            +52&nbsp;462&nbsp;220&nbsp;2004
           </li>
           <li>
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z" />
               <circle cx="12" cy="10" r="3" />
             </svg>
-            Selma, Oregon 97538
+            Paseo de los Pinos 1103, Irapuato, Guanajuato, Mexico
           </li>
           <li>
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -573,7 +591,7 @@
             </div>
           </li>
           <li class="skill-item">
-            <span class="label">Docker / CI&nbsp;&amp;&nbsp;CD</span>
+            <span class="label">Docker / CI/CD</span>
             <div class="skill-bar">
               <div class="skill-bar-fill" style="width:82%"></div>
             </div>
@@ -614,11 +632,12 @@
           <span class="tag">vitest / pytest / xUnit</span>
           <span class="tag">JWT / Auth</span>
           <span class="tag">OCR / pandas</span>
-          <span class="tag">PHP</span>
-          <span class="tag">SQLite</span>
+          <span class="tag">REST APIs</span>
+          <span class="tag">Prisma</span>
+          <span class="tag">CFDI 4.0 / SAT</span>
           <span class="tag">Bootstrap</span>
-          <span class="tag">C# / .NET</span>
           <span class="tag">cloudflared</span>
+          <span class="tag">Claude Code</span>
         </div>
       </div>
 
@@ -635,9 +654,9 @@
       <div class="sidebar-section">
         <h2>Certifications</h2>
         <ul style="list-style: none; font-size: 0.85rem; color: inherit; display: flex; flex-direction: column; gap: 8px;">
-          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/javascript-v9" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">JavaScript (V9)</a></li>
-          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/responsive-web-design" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Responsive Web Design</a></li>
-          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/javascript-algorithms-and-data-structures-v8" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">JavaScript Algorithms &amp; Data Structures</a></li>
+          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/javascript-v9" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">freeCodeCamp &mdash; JavaScript (v9)</a></li>
+          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/responsive-web-design" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">freeCodeCamp &mdash; Responsive Web Design</a></li>
+          <li><a href="https://www.freecodecamp.org/certification/danielzmgt/javascript-algorithms-and-data-structures-v8" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">freeCodeCamp &mdash; JavaScript Algorithms &amp; Data Structures</a></li>
         </ul>
       </div>
 
@@ -650,13 +669,11 @@
       <section class="profile">
         <h2 class="section-title">Professional Profile</h2>
         <p>
-          Full&#8209;Stack Developer who ships production software end to end &mdash; Windows desktop, cloud services,
-          and the web. Founder and lead engineer of <strong>Nexus POS</strong>, a commercial point&#8209;of&#8209;sale
-          platform in live production use, where I own every layer: an embedded PHP application server inside a
-          .NET&nbsp;8 WPF launcher, a dual&#8209;engine SQLite/MariaDB data layer, LAN multi&#8209;terminal operation
-          with offline degradation, and a TypeScript licensing, payments and AI backend on Vercel, Railway and Supabase.
-          Equally fluent in the modern web stack &mdash; Next.js, React, Astro, Python/FastAPI &mdash; with a strong
-          bias toward tested, secure systems and automated release pipelines.
+          Bilingual (English/Spanish) full&#8209;stack developer who ships production software end to end. Self&#8209;taught, building with HTML, JavaScript and the
+          Windows command line (CMD, PowerShell) since 2016. Founder and lead engineer of <strong>Nexus POS</strong>, a commercial point&#8209;of&#8209;sale platform in use at retail
+          stores in central Mexico: Windows desktop app (PHP&nbsp;8.2, .NET&nbsp;8), cloud licensing and payments
+          backend (TypeScript, Supabase, Stripe) and marketing site (Astro, React). Focused on automated testing, CI/CD
+          and Mexican e&#8209;invoicing (CFDI&nbsp;4.0). Available for remote work overlapping US business hours.
         </p>
       </section>
 
@@ -671,11 +688,10 @@
           </div>
           <p class="job-org">Multi&#8209;vertical retail point&#8209;of&#8209;sale platform</p>
           <ul>
-            <li>Sole architect and principal engineer of a commercial POS running in <strong>live production
+            <li>Lead architect and principal engineer of a commercial POS running in <strong>live production
                 installs</strong>, configurable across <strong>14 retail verticals</strong> &mdash; desktop
               application, cloud licensing service, installer, and marketing site.</li>
-            <li>Own the full release pipeline: automated version bump, build, integrity sealing, installer
-              compilation, cloud publish and delivery&#8209;channel verification &mdash; <strong>108 tracked
+            <li>Own the full release pipeline: automated version bump, build, installer compilation, cloud publish and delivery&#8209;channel verification &mdash; <strong>108 tracked
                 releases</strong> shipped.</li>
             <li>Built the engineering discipline around it: <strong>383 test files</strong> across five runners
               (pytest, xUnit, node:test, bash, PHP) and <strong>5 CI workflows</strong>, including a nightly
@@ -688,11 +704,38 @@
               ongoing support.</li>
           </ul>
         </div>
+
+        <div class="job">
+          <div class="job-header">
+            <span class="job-role">Freelance Full&#8209;Stack Developer</span>
+            <span class="job-dates">2024 &ndash; Present</span>
+          </div>
+          <p class="job-org">Client work for small businesses</p>
+          <ul>
+            <li><strong>3ZG Tool Nest:</strong> internal web platform that replaced scattered desktop scripts with
+              role&#8209;based tools for bank statements and SAT tax files (details below).</li>
+            <li><strong>Butcher&#8209;shop POS</strong> (PHP/MySQL) for Carnicer&iacute;a Antonio: multi&#8209;PC LAN
+              deployment, security hardening and remote support.</li>
+            <li>Legacy POS data migrations (Access .mdb &rarr; Nexus POS) for six retail clients, reconciled to the
+              cent.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <span class="job-role">Lead Carpenter &mdash; All Construction Elements</span>
+          </div>
+          <p class="job-org">Grants Pass, Oregon</p>
+          <ul>
+            <li>Led carpentry crews on construction projects: estimating, scheduling and client communication.</li>
+          </ul>
+        </div>
       </section>
 
       <!-- Featured Projects -->
       <section>
         <h2 class="section-title">Featured Projects</h2>
+        <p class="project-note">&#128274; Nexus and 3ZG are private products. Curated code excerpts are public on GitHub and linked under each project; full source access can be granted to recruiters on request.</p>
 
         <!-- Nexus POS -->
         <div class="project">
@@ -728,6 +771,7 @@
               featuring self&#8209;serve trial signup, Stripe checkout, gated downloads, cookieless first&#8209;party
               analytics, and a streaming AI assistant hardened against prompt injection.</li>
           </ul>
+          <p class="project-code">Code excerpts: <a href="https://github.com/DanielZmGt/nexus-pos-showcase" target="_blank" rel="noopener noreferrer">POS core</a> &middot; <a href="https://github.com/DanielZmGt/nexuspos-landing-showcase" target="_blank" rel="noopener noreferrer">marketing site</a></p>
           <div class="project-gallery">
             <a href="img/nexus-login.jpg" target="_blank" rel="noopener noreferrer">
               <img src="img/nexus-login.jpg" alt="Nexus POS &mdash; tenant login screen" loading="lazy" />
@@ -745,7 +789,7 @@
               <img src="img/nexus-inventory.jpg" alt="Nexus POS &mdash; physical inventory module" loading="lazy" />
             </a>
           </div>
-          <p class="project-note">&#128274; Private project &mdash; source&#8209;code access can be granted to recruiters for inspection on request.</p>
+          
         </div>
 
         <!-- Nexus Cloud & Licensing Infrastructure -->
@@ -764,9 +808,8 @@
               trigger. Routing, body parsing, size limits, CORS and rate limiting are hand&#8209;written, with no HTTP
               framework.</li>
             <li>Per&#8209;machine licensing and entitlement service: three sales tiers over a 12&#8209;module catalog
-              plus add&#8209;ons sold &agrave; la carte, with the effective module set always derived from a signed
-              artifact rather than client&#8209;writable state.</li>
-            <li>Signed auto&#8209;update channel with a release gate that distinguishes &ldquo;already up to
+              plus add&#8209;ons sold &agrave; la carte.</li>
+            <li>Auto&#8209;update channel with a release gate that distinguishes &ldquo;already up to
               date&rdquo; from &ldquo;the channel is dead&rdquo; &mdash; two conditions that otherwise return an
               identical HTTP 204 and once stalled an entire release silently.</li>
             <li>Payments through Stripe (Checkout plus signature&#8209;verified webhooks) and Conekta, covering both
@@ -777,7 +820,8 @@
             <li><strong>450 test cases</strong> over a dependency&#8209;injected route layer that runs with no network
               and no database.</li>
           </ul>
-          <p class="project-note">&#128274; Private project &mdash; source&#8209;code access can be granted to recruiters for inspection on request.</p>
+          <p class="project-code">Code excerpts: <a href="https://github.com/DanielZmGt/nexus-cloud-showcase" target="_blank" rel="noopener noreferrer">cloud backend</a> &middot; <a href="https://github.com/DanielZmGt/nexus-relevo-showcase" target="_blank" rel="noopener noreferrer">branch-sync relay</a></p>
+          
         </div>
 
         <!-- 3ZG Tool Nest -->
@@ -796,8 +840,7 @@
           <ul>
             <li>Bank statement tagger for multiple Mexican banks (BBVA, Banamex, HSBC, Monex, Santander) with OCR
               support; outputs structured Excel reports.</li>
-            <li>Excel &amp; PDF consolidators, IVA Import Generator (ASC &rarr; SAT), UUID Finder/Consolidator, and
-              formula stripper.</li>
+            <li>Excel &amp; PDF consolidators, IVA Import Generator (ASC &rarr; SAT) and UUID Finder/Consolidator.</li>
             <li>Admin panel with granular user &amp; tool management, and a built&#8209;in AI agent powered by Google
               Gemini.</li>
             <li>Direct&#8209;to&#8209;worker file upload architecture bypasses Vercel payload limits while preserving
@@ -806,6 +849,7 @@
               generation on every build.</li>
             <li>Complete English/Spanish i18n and Row&#8209;Level Security (RLS) on all Supabase tables.</li>
           </ul>
+          <p class="project-code">Code excerpts: <a href="https://github.com/DanielZmGt/tool-nest-showcase" target="_blank" rel="noopener noreferrer">Tool Nest</a></p>
           <div class="project-gallery">
             <a href="img/tool-nest-dashboard.png" target="_blank" rel="noopener noreferrer">
               <img src="img/tool-nest-dashboard.png" alt="3ZG Tool Nest &mdash; tools dashboard" loading="lazy" />
@@ -814,7 +858,19 @@
               <img src="img/tool-nest-bank-tagger.jpg" alt="3ZG Tool Nest &mdash; Bank Statement Tagger" loading="lazy" />
             </a>
           </div>
-          <p class="project-note">&#128274; Private project &mdash; source&#8209;code access can be granted to recruiters for inspection on request.</p>
+          
+        </div>
+
+        <!-- Code samples -->
+        <div class="project">
+          <div class="project-header">
+            <span class="project-name">More Code Samples</span>
+            <span class="project-stack">Public excerpts of private projects on GitHub</span>
+          </div>
+          <ul>
+            <li><strong><a href="https://github.com/DanielZmGt/descarga-masiva-sat-showcase" target="_blank" rel="noopener noreferrer">SAT bulk CFDI downloader</a></strong> &mdash; Python desktop tool that bulk&#8209;downloads CFDI invoices from the SAT web service with an e.firma.</li>
+            <li><strong><a href="https://github.com/DanielZmGt/sketchup-studio-showcase" target="_blank" rel="noopener noreferrer">SketchUp Studio</a></strong> &mdash; agent pipeline that plans, builds, reviews and renders house models in SketchUp through MCP (Ruby).</li>
+          </ul>
         </div>
 
         <!-- Galería y Enmarcados del Bajío -->
@@ -860,19 +916,6 @@
         </div>
       </section>
 
-      <!-- Workflow Optimization Tools -->
-      <section class="workflow">
-        <h2 class="section-title">Workflow Optimization</h2>
-        <p>
-          Consistent use of automation and AI&#8209;assisted tools to accelerate development: <strong>Claude
-            Code</strong>
-          as a terminal&#8209;based coding assistant, <strong>GitHub Actions</strong> for CI/CD pipelines,
-          <strong>Docker&nbsp;/&nbsp;Docker Compose</strong> for reproducible environments, and
-          <strong>Vercel&nbsp;/&nbsp;Railway</strong> for zero&#8209;downtime continuous deployments. On Nexus this
-          extends to a fully scripted <strong>release pipeline</strong> whose verification gates abort the release
-          rather than ship a broken delivery channel.
-        </p>
-      </section>
 
     </main>
   </div>
