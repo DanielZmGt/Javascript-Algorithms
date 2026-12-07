@@ -329,6 +329,17 @@
       box-shadow: 0 4px 14px rgba(0, 0, 0, .16);
     }
 
+    .project-code {
+      margin-top: 6px;
+      font-size: .8rem;
+      color: #555;
+    }
+
+    .project-code a {
+      color: #1c2b3a;
+      font-weight: 600;
+    }
+
     .project-note {
       margin-top: 10px;
       font-size: .8rem;
@@ -726,7 +737,7 @@
       <!-- Proyectos Destacados -->
       <section>
         <h2 class="section-title">Proyectos destacados</h2>
-        <p class="project-note">&#128274; El código de Nexus y 3ZG es privado; puedo compartir acceso con reclutadores que lo soliciten.</p>
+        <p class="project-note">&#128274; Nexus y 3ZG son productos privados. Hay extractos del código publicados en GitHub, enlazados en cada proyecto; puedo dar acceso al código completo a reclutadores que lo soliciten.</p>
 
         <!-- Nexus POS -->
         <div class="project">
@@ -761,6 +772,7 @@
               alta de prueba autoservicio, checkout de Stripe, descargas restringidas, analítica propia sin cookies y
               un asistente de IA en streaming protegido contra inyección de prompts.</li>
           </ul>
+          <p class="project-code">Extractos del código: <a href="https://github.com/DanielZmGt/nexus-pos-showcase" target="_blank" rel="noopener noreferrer">núcleo del POS</a> &middot; <a href="https://github.com/DanielZmGt/nexuspos-landing-showcase" target="_blank" rel="noopener noreferrer">sitio de ventas</a></p>
           <div class="project-gallery">
             <a href="img/nexus-login.jpg" target="_blank" rel="noopener noreferrer">
               <img src="img/nexus-login.jpg" alt="Nexus POS — pantalla de acceso" loading="lazy" />
@@ -809,6 +821,7 @@
             <li><strong>450 casos de prueba</strong> sobre una capa de rutas con inyección de dependencias que corre
               sin red y sin base de datos.</li>
           </ul>
+          <p class="project-code">Extractos del código: <a href="https://github.com/DanielZmGt/nexus-cloud-showcase" target="_blank" rel="noopener noreferrer">backend en la nube</a> &middot; <a href="https://github.com/DanielZmGt/nexus-relevo-showcase" target="_blank" rel="noopener noreferrer">relevo de sincronización entre sucursales</a></p>
           
         </div>
 
@@ -834,6 +847,7 @@
             <li>CI/CD con GitHub Actions: linting, pruebas, pip-audit, npm audit y generación de SBOM (CycloneDX).</li>
             <li>Internacionalización completa (inglés/español) y seguridad con RLS en todas las tablas de Supabase.</li>
           </ul>
+          <p class="project-code">Extractos del código: <a href="https://github.com/DanielZmGt/tool-nest-showcase" target="_blank" rel="noopener noreferrer">Tool Nest</a></p>
           <div class="project-gallery">
             <a href="img/tool-nest-dashboard.png" target="_blank" rel="noopener noreferrer">
               <img src="img/tool-nest-dashboard.png" alt="3ZG Tool Nest — panel de herramientas" loading="lazy" />
@@ -843,6 +857,20 @@
             </a>
           </div>
           
+        </div>
+
+        <!-- Code samples -->
+        <div class="project">
+          <div class="project-header">
+            <span class="project-name">Más muestras de código</span>
+            <span class="project-stack">Extractos públicos de proyectos privados en GitHub</span>
+          </div>
+          <ul>
+            <li><strong><a href="https://github.com/DanielZmGt/onyx-pos-showcase" target="_blank" rel="noopener noreferrer">Onyx POS</a></strong> &mdash; punto de venta para restaurantes que funciona sin internet: Flutter, PowerSync y Supabase con seguridad a nivel de fila.</li>
+            <li><strong><a href="https://github.com/DanielZmGt/descarga-masiva-sat-showcase" target="_blank" rel="noopener noreferrer">Descarga masiva de CFDI del SAT</a></strong> &mdash; aplicación de escritorio en Python que descarga CFDI en lote desde el servicio web del SAT con e.firma.</li>
+            <li><strong><a href="https://github.com/DanielZmGt/sketchup-studio-showcase" target="_blank" rel="noopener noreferrer">SketchUp Studio</a></strong> &mdash; flujo de agentes que planea, construye, revisa y renderiza modelos de casas en SketchUp mediante MCP (Ruby).</li>
+            <li><strong><a href="https://github.com/DanielZmGt/reino-mizaba-showcase" target="_blank" rel="noopener noreferrer">Reino MiZaBa</a></strong> &mdash; juego web cooperativo multijugador: TypeScript, Vite, Kaplay y Supabase Realtime.</li>
+          </ul>
         </div>
 
         <!-- Galería y Enmarcados del Bajío -->
