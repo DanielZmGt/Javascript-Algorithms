@@ -685,18 +685,17 @@
         <div class="job">
           <div class="job-header">
             <span class="job-role">Fundador y Desarrollador Principal — Nexus POS</span>
-            <span class="job-dates">2025 – Actualidad</span>
+            <span class="job-dates">Dic. 2025 – Actualidad</span>
           </div>
-          <p class="job-org">Plataforma multi‑vertical de punto de venta para comercio minorista</p>
+          <p class="job-org">Punto de venta para comercios de 14 giros</p>
           <ul>
             <li>Arquitecto e ingeniero principal de un POS comercial en <strong>instalaciones productivas
                 reales</strong>, configurable para <strong>14 giros de negocio</strong>: aplicación de escritorio,
               servicio de licenciamiento en la nube, instalador y sitio de marketing.</li>
             <li>Responsable del pipeline de release completo y automatizado: incremento de versión, compilación, generación del instalador, publicación en la nube y verificación del canal de
-              entrega — <strong>108 versiones liberadas</strong>.</li>
-            <li>Establecí las prácticas de calidad del producto: <strong>383 archivos de pruebas</strong> en cinco
-              ejecutores (pytest, xUnit, node:test, bash y PHP) y <strong>5 flujos de CI</strong>, con un simulacro
-              nocturno de falla en LAN y una sonda diaria que detecta un canal de actualización caído antes que el
+              entrega — <strong>173 versiones publicadas</strong>.</li>
+            <li>Establecí las prácticas de calidad del producto: <strong>más de 1,000 archivos de pruebas</strong> en cinco
+              ejecutores (pytest, xUnit, node:test, bash y PHP) y <strong>6 flujos de CI</strong>, con un simulacro de falla en LAN y una sonda diaria que detecta un canal de actualización caído antes que el
               cliente.</li>
             <li>También desarrollé dos productos complementarios sobre el mismo núcleo: un vertical para restaurantes
               (servicio a mesa y pantalla de cocina) y un complemento de contabilidad de partida doble que valida el cuadre de cada póliza al registrarla.</li>
@@ -708,10 +707,11 @@
         <div class="job">
           <div class="job-header">
             <span class="job-role">Desarrollador Full‑Stack Freelance</span>
-            <span class="job-dates">2024 – Actualidad</span>
+            <span class="job-dates">Ago. 2024 – Actualidad</span>
           </div>
           <p class="job-org">Proyectos para pequeñas empresas</p>
           <ul>
+            <li><strong>Automatización:</strong> herramientas a la medida para clientes.</li>
             <li><strong>3ZG Tool Nest:</strong> plataforma web interna que reemplazó scripts de escritorio dispersos
               con herramientas por rol para estados de cuenta y archivos fiscales del SAT (detalle abajo).</li>
             <li><strong>Punto de venta para carnicería</strong> (PHP/MySQL) para Carnicería Antonio: despliegue en
@@ -724,6 +724,7 @@
         <div class="job">
           <div class="job-header">
             <span class="job-role">Carpintero líder — All Construction Elements</span>
+            <span class="job-dates">Abr. 2022 – Jul. 2024</span>
           </div>
           <p class="job-org">Grants Pass, Oregón, EE. UU.</p>
           <ul>
@@ -756,7 +757,7 @@
               automáticos y orquestación de actualizaciones, sin que el cliente instale ningún runtime.</li>
             <li>Capa de datos de doble motor: un mismo cuerpo de SQL corre sobre SQLite (instalaciones portátiles) y
               MariaDB (multi‑caja) mediante una subclase de PDO que traduce el dialecto en tiempo de ejecución — un
-              esquema de <strong>60 tablas</strong> con <strong>36 migraciones idempotentes de auto‑reparación</strong>
+              esquema de <strong>más de 70 tablas</strong> con <strong>42 migraciones idempotentes de auto‑reparación</strong>
               que reparan instalaciones antiguas sin un ejecutor de migraciones.</li>
             <li>Contabilidad por libro de eventos para inventario, cuentas por cobrar y por pagar, con un único punto
               de escritura, que reemplazó <strong>14 cálculos de saldo divergentes</strong> —dos con errores en
@@ -764,9 +765,11 @@
             <li>Operación multi‑caja en LAN: varias cajas contra una sola base de datos, con espejo local y una
               compuerta de degradación que permite seguir vendiendo cuando el servidor se cae, verificada por una
               prueba de extremo a extremo que apaga el servidor a mitad de la corrida.</li>
-            <li><strong>201 permisos granulares</strong> sobre 4 roles mediante un mapa de 144 entradas de página a
+            <li><strong>54 permisos configurables</strong> sobre 4 roles mediante un mapa de 177 entradas de página a
               permiso; toda acción que afecte precios está restringida y queda registrada en bitácora de auditoría.
             </li>
+            <li>Asistente de IA que responde preguntas sobre los datos del negocio con consultas predefinidas que corren en el
+              equipo del cliente; el modelo nunca accede a la base de datos. Interfaz disponible en español y chino.</li>
             <li>Sitio de marketing en nexuspos.com.mx — Astro&nbsp;6 con islas de React&nbsp;19 y Tailwind&nbsp;v4, con
               alta de prueba autoservicio, checkout de Stripe, descargas restringidas, analítica propia sin cookies y
               un asistente de IA en streaming protegido contra inyección de prompts.</li>
@@ -803,7 +806,7 @@
             El backend que vende, licencia, actualiza y da soporte a cada instalación de Nexus en campo.
           </p>
           <ul>
-            <li><strong>31 endpoints HTTP</strong> sobre un despliegue híbrido: funciones serverless en Vercel más un
+            <li><strong>35 endpoints HTTP</strong> sobre un despliegue híbrido: funciones serverless en Vercel más un
               servidor Node de larga vida en Railway, con webhooks de base de datos de Supabase como disparador de
               trabajos asíncronos. El ruteo, el parseo de cuerpo, los topes de tamaño, CORS y el limitador de tasa
               están escritos a mano, sin framework HTTP.</li>
@@ -817,7 +820,7 @@
             <li>Conmutación por falla entre dos proveedores de IA (NVIDIA NIM → Anthropic) detrás de un adaptador
               bidireccional de payload, para que el resto del código hable un solo dialecto; endpoints consolidados en
               routers catch‑all para caber en el tope de 12 funciones de la plataforma.</li>
-            <li><strong>450 casos de prueba</strong> sobre una capa de rutas con inyección de dependencias que corre
+            <li><strong>1,368 casos de prueba</strong> sobre una capa de rutas con inyección de dependencias que corre
               sin red y sin base de datos.</li>
           </ul>
           <p class="project-code">Extractos del código: <a href="https://github.com/DanielZmGt/nexus-cloud-showcase" target="_blank" rel="noopener noreferrer">backend en la nube</a> &middot; <a href="https://github.com/DanielZmGt/nexus-relevo-showcase" target="_blank" rel="noopener noreferrer">relevo de sincronización entre sucursales</a></p>
