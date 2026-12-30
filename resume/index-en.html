@@ -684,18 +684,16 @@
         <div class="job">
           <div class="job-header">
             <span class="job-role">Founder &amp; Lead Developer &mdash; Nexus POS</span>
-            <span class="job-dates">2025 &ndash; Present</span>
+            <span class="job-dates">Dec 2025 &ndash; Present</span>
           </div>
-          <p class="job-org">Multi&#8209;vertical retail point&#8209;of&#8209;sale platform</p>
+          <p class="job-org">Point of sale for 14 types of retail business</p>
           <ul>
             <li>Lead architect and principal engineer of a commercial POS running in <strong>live production
                 installs</strong>, configurable across <strong>14 retail verticals</strong> &mdash; desktop
               application, cloud licensing service, installer, and marketing site.</li>
-            <li>Own the full release pipeline: automated version bump, build, installer compilation, cloud publish and delivery&#8209;channel verification &mdash; <strong>108 tracked
-                releases</strong> shipped.</li>
-            <li>Built the engineering discipline around it: <strong>383 test files</strong> across five runners
-              (pytest, xUnit, node:test, bash, PHP) and <strong>5 CI workflows</strong>, including a nightly
-              two&#8209;terminal LAN failure drill and a daily probe that catches a dead update channel before
+            <li>Own the full release pipeline: automated version bump, build, installer compilation, cloud publish and delivery&#8209;channel verification &mdash; <strong>173 published releases</strong> shipped.</li>
+            <li>Built the engineering discipline around it: <strong>1,000+ test files</strong> across five runners
+              (pytest, xUnit, node:test, bash, PHP) and <strong>6 CI workflows</strong>, including a two&#8209;terminal LAN failure drill and a daily probe that catches a dead update channel before
               customers do.</li>
             <li>Also built two companion products on the same core: a restaurant vertical (table service, kitchen
               display system) and a double&#8209;entry accounting add&#8209;on enforcing a balance invariant at write
@@ -708,10 +706,11 @@
         <div class="job">
           <div class="job-header">
             <span class="job-role">Freelance Full&#8209;Stack Developer</span>
-            <span class="job-dates">2024 &ndash; Present</span>
+            <span class="job-dates">Aug 2024 &ndash; Present</span>
           </div>
           <p class="job-org">Client work for small businesses</p>
           <ul>
+            <li><strong>Automation:</strong> custom tools for clients.</li>
             <li><strong>3ZG Tool Nest:</strong> internal web platform that replaced scattered desktop scripts with
               role&#8209;based tools for bank statements and SAT tax files (details below).</li>
             <li><strong>Butcher&#8209;shop POS</strong> (PHP/MySQL) for Carnicer&iacute;a Antonio: multi&#8209;PC LAN
@@ -724,6 +723,7 @@
         <div class="job">
           <div class="job-header">
             <span class="job-role">Lead Carpenter &mdash; All Construction Elements</span>
+            <span class="job-dates">Apr 2022 &ndash; Jul 2024</span>
           </div>
           <p class="job-org">Grants Pass, Oregon</p>
           <ul>
@@ -755,7 +755,7 @@
               backups and update orchestration, with no runtime installed on the client machine.</li>
             <li>Dual&#8209;engine data layer: one SQL codebase runs on both SQLite (portable installs) and MariaDB
               (multi&#8209;terminal) through a PDO subclass that translates dialect at runtime &mdash; a
-              <strong>60&#8209;table schema</strong> with <strong>36 idempotent self&#8209;healing migrations</strong>
+              <strong>70+ table schema</strong> with <strong>42 idempotent self&#8209;healing migrations</strong>
               that repair older installs without a migration runner.
             </li>
             <li>Event&#8209;ledger accounting for inventory, receivables and payables behind single write
@@ -764,9 +764,11 @@
             <li>LAN multi&#8209;terminal operation: several registers against one database with local mirroring and a
               degradation gate that keeps the store selling when the server drops, verified by an end&#8209;to&#8209;end
               test that kills the server mid&#8209;run.</li>
-            <li><strong>201 granular permission keys</strong> across 4 roles via a 144&#8209;entry
+            <li><strong>54 configurable permissions</strong> across 4 roles via a 177&#8209;entry
               page&#8209;to&#8209;permission map; every price&#8209;affecting action is gated and written to an audit
               log.</li>
+            <li>AI assistant that answers questions about the store&rsquo;s data through predefined queries run on the
+              client&rsquo;s machine; the model never touches the database. Interface available in Spanish and Chinese.</li>
             <li>Marketing site at nexuspos.com.mx &mdash; Astro&nbsp;6 with React&nbsp;19 islands and Tailwind&nbsp;v4,
               featuring self&#8209;serve trial signup, Stripe checkout, gated downloads, cookieless first&#8209;party
               analytics, and a streaming AI assistant hardened against prompt injection.</li>
@@ -803,7 +805,7 @@
             The backend that sells, licenses, updates and supports every Nexus installation in the field.
           </p>
           <ul>
-            <li><strong>31 HTTP endpoints</strong> across a hybrid deployment &mdash; Vercel serverless functions plus
+            <li><strong>35 HTTP endpoints</strong> across a hybrid deployment &mdash; Vercel serverless functions plus
               a long&#8209;lived Node server on Railway, with Supabase database webhooks as the asynchronous job
               trigger. Routing, body parsing, size limits, CORS and rate limiting are hand&#8209;written, with no HTTP
               framework.</li>
@@ -817,7 +819,7 @@
             <li>Two&#8209;provider AI failover (NVIDIA NIM &rarr; Anthropic) behind a bidirectional payload adapter so
               the rest of the codebase speaks a single dialect; endpoints consolidated into catch&#8209;all routers to
               fit the platform&rsquo;s 12&#8209;function ceiling.</li>
-            <li><strong>450 test cases</strong> over a dependency&#8209;injected route layer that runs with no network
+            <li><strong>1,368 test cases</strong> over a dependency&#8209;injected route layer that runs with no network
               and no database.</li>
           </ul>
           <p class="project-code">Code excerpts: <a href="https://github.com/DanielZmGt/nexus-cloud-showcase" target="_blank" rel="noopener noreferrer">cloud backend</a> &middot; <a href="https://github.com/DanielZmGt/nexus-relevo-showcase" target="_blank" rel="noopener noreferrer">branch-sync relay</a></p>
